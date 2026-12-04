@@ -8,8 +8,7 @@ order: 2
 Here is a list of my most recent publications.
 
 <h3><a href="https://aclanthology.org/2026.emnlp-main.139/">Evaluating Communicative Belief Updates in Large Language Models via Implicature Recognition and Cancellation</a></h3>
-<b>Cesare Spinoso-Di Piano</b>, Verna Dankers, Marius Mosbach and Jackie Chi Kit Cheung<br>
-<i>Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)</i>
+<b>Cesare Spinoso-Di Piano</b>, Verna Dankers, Marius Mosbach and Jackie Chi Kit Cheung. <i>Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)</i>
 
 <button onclick="HideShowElement('implicature')">More details</button>
 <div id="implicature" style="display: none;">
@@ -18,8 +17,7 @@ In this paper, we investigate the ability of LLMs to form and update unspoken be
 </div>
 
 <h3><a href="https://aclanthology.org/2026.mrl-1.1/">Testing the Assumptions of Active Learning for Translation Tasks with Few Samples</a></h3>
-Lorenzo Jaime Yu Flores, <b>Cesare Spinoso-Di Piano</b>, Ori Ernst, David Ifeoluwa Adelani and Jackie Chi Kit Cheung<br>
-<i>6th Workshop on Multilingual Representation Learning (MRL 2026)</i>
+Lorenzo Jaime Yu Flores, <b>Cesare Spinoso-Di Piano</b>, Ori Ernst, David Ifeoluwa Adelani and Jackie Chi Kit Cheung. <i>6th Workshop on Multilingual Representation Learning (MRL 2026)</i>
 
 <button onclick="HideShowElement('al_mt')">More details</button>
 <div id="al_mt" style="display: none;">
@@ -29,8 +27,7 @@ In this paper, we test various active learning (AL) algorithms for translation. 
 </div>
 
 <h3><a href="https://arxiv.org/abs/2604.08974">Confident in a Confidence Score: Investigating the Sensitivity of the Calibration of Confidence Scores to Supervised Fine-Tuning in Generation Tasks</a></h3>
-Lorenzo Jaime Yu Flores, <b>Cesare Spinoso-Di Piano</b> and Jackie Chi Kit Cheung<br>
-<i>Third Workshop on Uncertainty-Aware NLP (UncertaiNLP 2026)</i>
+Lorenzo Jaime Yu Flores, <b>Cesare Spinoso-Di Piano</b> and Jackie Chi Kit Cheung. <i>Third Workshop on Uncertainty-Aware NLP (UncertaiNLP 2026)</i>
 
 <button onclick="HideShowElement('calibration')">More details</button>
 <div id="calibration" style="display: none;">
@@ -40,8 +37,7 @@ Here, we investigate how supervised fine-tuning (SFT) affects the calibration of
 </div>
 
 <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40251">Identifying and Analyzing Task-Encoding Tokens in Large Language Models</a></h3>
-Yu Bai, Heyan Huang, <b>Cesare Spinoso-Di Piano</b>, Marc-Antoine Rondeau, Sanxing Chen, Yang Gao and Jackie Chi Kit Cheung<br>
-<i>AAAI Conference on Artificial Intelligence (AAAI 2026)</i>
+Yu Bai, Heyan Huang, <b>Cesare Spinoso-Di Piano</b>, Marc-Antoine Rondeau, Sanxing Chen, Yang Gao and Jackie Chi Kit Cheung. <i>AAAI Conference on Artificial Intelligence (AAAI 2026)</i>
 
 <button onclick="HideShowElement('tek')">More details</button>
 <div id="tek" style="display: none;">
@@ -50,8 +46,7 @@ This paper was the result of a project led by the wonderful <a href="https://yba
 </div>
 
 <h3><a href="https://arxiv.org/abs/2506.09301">\((RSA)^2\): A Rhetorical-Strategy-Aware Rational Speech Act Framework for Figurative Language Understanding</a></h3>
-<b>Cesare Spinoso-Di Piano</b>, David Austing, Pablo Piantanida and Jackie Chi Kit Cheung<br>
-<i>63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)</i>
+<b>Cesare Spinoso-Di Piano</b>, David Austing, Pablo Piantanida and Jackie Chi Kit Cheung. <i>63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)</i>
 
 <button onclick="HideShowElement('rsa_two')">More details</button>
 <div id="rsa_two" style="display: none;">
@@ -61,8 +56,7 @@ A record-setting blizzard is raging through Montreal. Your friend says "Wow, the
 </div>
 
 <h3><a href="https://arxiv.org/abs/2411.06524">Does This Summary Answer My Question? Modeling Query-Focused Summary Readers with Rational Speech Acts</a></h3>
-<b>Cesare Spinoso-Di Piano</b> and Jackie Chi Kit Cheung<br>
-<i>Workshop on Customizable NLP (CustomNLP4U) @ EMNLP 2024</i>
+<b>Cesare Spinoso-Di Piano</b> and Jackie Chi Kit Cheung. <i>Workshop on Customizable NLP (CustomNLP4U) @ EMNLP 2024</i>
 
 <button onclick="HideShowElement('qfs')">More details</button>
 <div id="qfs" style="display: none;">
@@ -72,8 +66,7 @@ This paper which was presented as a poster at the CustomNLP4U Workshop proposed 
 </div>
 
 <h3><a href="https://aclanthology.org/2023.findings-emnlp.993/">Qualitative Code Suggestion: A Human-Centric Approach to Qualitative Coding</a></h3>
-<b>Cesare Spinoso-Di Piano</b>, Samira Rahimi and Jackie Chi Kit Cheung<br>
-<i>Findings of the Association for Computational Linguistics: EMNLP 2023</i>
+<b>Cesare Spinoso-Di Piano</b>, Samira Rahimi and Jackie Chi Kit Cheung. <i>Findings of the Association for Computational Linguistics: EMNLP 2023</i>
 
 <button onclick="HideShowElement('qcs')">More details</button>
 <div id="qcs" style="display: none;">
@@ -82,8 +75,7 @@ This publication was the result of the work I carried out during my Master's at 
 </div>
 
 <h3><a href="https://aclanthology.org/2023.conll-babylm.18/">McGill BabyLM Shared Task Submission: The Effects of Data Formatting and Structural Biases</a></h3>
-Ziling Cheng, Rahul Aralikatte, Ian Porada, <b>Cesare Spinoso-Di Piano</b> and Jackie Chi Kit Cheung<br>
-<i>BabyLM Challenge @ CoNLL 2023</i>
+Ziling Cheng, Rahul Aralikatte, Ian Porada, <b>Cesare Spinoso-Di Piano</b> and Jackie Chi Kit Cheung. <i>BabyLM Challenge @ CoNLL 2023</i>
 
 <button onclick="HideShowElement('details_babylm')">More details</button>
 <div id="details_babylm" style="display: none;">
@@ -92,8 +84,7 @@ This publication was the result of a project led by the brilliant and tremendous
 </div>
 
 <h3><a href="https://www.sciencedirect.com/science/article/pii/S1054139X21003931">Mental Health–Related Emergency Department Visits in Adolescents Before and During the COVID-19 Pandemic: A Multicentric Retrospective Study</a></h3>
-Nicholas Chadi, <b>Cesare Spinoso-Di Piano</b>, Esli Osmanlliu, Jocelyn Gravel and Olivier Drouin<br>
-<i>Journal of Adolescent Health (2021)</i>
+Nicholas Chadi, <b>Cesare Spinoso-Di Piano</b>, Esli Osmanlliu, Jocelyn Gravel and Olivier Drouin. <i>Journal of Adolescent Health (2021)</i>
 
 <button onclick="HideShowElement('details_covid_teens')">More details</button>
 <div id="details_covid_teens" style="display: none;">
