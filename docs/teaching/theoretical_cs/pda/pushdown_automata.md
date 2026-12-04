@@ -9,7 +9,7 @@ order: 14
 
 <!-- Slides for this section can be found [here](pushdown_automata.pdf). -->
 
-In this section, we will be discussing pushdown automata (PDA), which are the automata equivalent (in expressive power) to context-free grammars. PDA are similar in nature to NFA+$$\varepsilon$$ except that they are equipped with an additional data structure: a stack. I will first give some general intuitions about how PDA work. The rest of the section will be examples and exercises about creating PDA which recognize context-free languages. Note that, technically speaking, this is a presention of **N**PDA: **non-deterministic** pushdown automata. Deterministic pushdown automta are not covered in this section.
+In this section, we will be discussing pushdown automata (PDA), which are the automata equivalent (in expressive power) to context-free grammars. PDA are similar in nature to NFA+$$\varepsilon$$ except that they are equipped with an additional data structure: a stack. I will first give some general intuitions about how PDA work. The rest of the section will be examples and exercises about creating PDA which recognize context-free languages. Note that, technically speaking, this is a presentation of **N**PDA: **non-deterministic** pushdown automata. Deterministic pushdown automata are not covered in this section.
 
 # What are pushdown automata? 
 
