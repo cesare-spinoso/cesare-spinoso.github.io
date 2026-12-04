@@ -33,7 +33,7 @@ I discuss each of these steps in detail.
 
 <h4>Removing useless productions</h4>
 
-**Extremely important note:** In the next video, I discuss useless productions in the **wrong order**. Useless productions should always be removed by first removing non-generating variables and *then* unreachable variables. Why? Because removing non-generating variables may introduce unreachbility. Please keep this in mind for the exercises below.
+**Extremely important note:** In the next video, I discuss useless productions in the **wrong order**. Useless productions should always be removed by first removing non-generating variables and *then* unreachable variables. Why? Because removing non-generating variables may introduce unreachability. Please keep this in mind for the exercises below.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Gj2ls520Xyg?si=juS4CmrIhizJeTKK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -14,7 +14,7 @@ This is the archived website of the Comp 330 - Theory of Computation class which
 **Class location**: Stewart Biology S1/4 <br>
 
 
-## Schedule, lectures notes and supplementary material
+## Schedule, lecture notes and supplementary material
 
 | Lecture | Date | Topic | Lecture Video | Lecture Notes | Extra Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -24,13 +24,13 @@ This is the archived website of the Comp 330 - Theory of Computation class which
 | 4 | Sept 12 | Minimal DFA, Non-deterministic finite automata (NFA) | [Recording](https://youtu.be/8HwxerHzrt8) | [Notes](./lecture_notes/lecture4_annotated.pdf) |  |
 | 5 | Sept 14 | NFA=DFA, NFA+$$ \varepsilon $$ | [Recording](https://youtu.be/umlVRpkfAHw) | [Notes](./lecture_notes/lecture5_annotated.pdf) | [Supplementary: Formal proof of equivalence](./lecture_notes/lecture5_supplementary.pdf) |
 | 6 | Sept 19 | Closure properties of regular languages | [Recording](https://youtu.be/85qWDf3-xYw) | [Notes](./lecture_notes/lecture6_annotated.pdf) |  |
-| 7 | Sept 21 | Regular expressions | [Recording (Part 1 of 6)](https://youtu.be/Otzzg1aMlGU) - See the Youtube playlist for the other parts | [Notes](./lecture_notes/lecture7_annotated.pdf) | [Supplementary: Expanded discussion of conversion algorithm](./lecture_notes/lecture7_supplementary.pdf) |
+| 7 | Sept 21 | Regular expressions | [Recording (Part 1 of 6)](https://youtu.be/Otzzg1aMlGU) - See the YouTube playlist for the other parts | [Notes](./lecture_notes/lecture7_annotated.pdf) | [Supplementary: Expanded discussion of conversion algorithm](./lecture_notes/lecture7_supplementary.pdf) |
 | 8 | Sept 26 | DFA minimization | [Recording](https://youtu.be/JdMshEUOQJc) | [Notes](./lecture_notes/lecture8_annotated.pdf) |  |
 | 9 | Sept 28 | The Myhill-Nerode theorem | [Recording](https://youtu.be/VWWFwXemCSc) | [Notes](./lecture_notes/lecture9_annotated.pdf) |  |
 | 10 | Oct 3 | Non-regular languages, The Pumping lemma | [M-N to show non-regularity](https://www.youtube.com/watch?feature=shared&v=7E7pCcK1wy0) + [Non-regular language intuitions](https://www.youtube.com/watch?v=-HjTIQrlXEI) | [Notes](./lecture_notes/lecture10_cesare_notes.pdf) |  |
 | 11 | Oct 5 | Proving languages are not regular | [Recording](https://youtu.be/vkQMnNGlMXM) | [Notes](./lecture_notes/lecture11_annotated.pdf) |  |
 | 12 | Oct 10 | Midterm review | No video. | [Notes](./lecture_notes/lecture12_annotated.pdf) |  |
-| - | Oct 12 | **Midterm exam** | | |
+| - | Oct 12 | **Midterm exam** | | | |
 | 13 | Oct 17 | Intro to context-free languages (CFLs) and the Chomsky hierarchy | [Recording](https://youtu.be/F4rC0lPLCdg) | [Notes](./lecture_notes/lecture13_annotated.pdf) |  |
 | 14 | Oct 19 | CFLs: Proof of correctness and closure properties | [Recording](https://youtu.be/nFfqzhGeQ7M) | [Notes](./lecture_notes/lecture14_annotated.pdf) | [Supplementary: Completing induction argument](./lecture_notes/lecture14_induction.pdf) |
 | 15 | Oct 24 | CFLs: Ambiguity and CFL-related decision procedures  | No video. | [Notes](./lecture_notes/lecture15_annotated.pdf) | [Supplementary: Formal definitions](./lecture_notes/lecture15_extra_handwritten.pdf) |
